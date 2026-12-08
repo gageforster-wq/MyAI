@@ -1,7 +1,9 @@
 from functions.get_files_info import get_files_info
 
 
-print(get_files_info("calculator", "."))
-print(get_files_info("calculator", "/bin"))
-print(get_files_info("calculator", "../"))
-print(get_files_info("calculator", "main.py"))
+tests = ['.', 'pkg', '/bin', '../']
+for x in tests:
+    print(f'Result for {x} directory:')
+    print(f'{get_files_info("calculator", x)}')
+
+
